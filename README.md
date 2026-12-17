@@ -8,6 +8,10 @@ Código associado à tese de doutorado *SABIÁ+: um sistema baseado em aprendiza
 
 Versão 4, revisão de 07/12/2026 (`SABIA_v4.py`).
 
+## Manual
+
+[Manual Técnico-Pedagógico do Sistema SABIÁ+](Manual_SABIA_plus.pdf)
+
 ## O que faz
 
 A partir das respostas de um simulado, o programa calcula a estimativa de desempenho por fórmula heurística, treina um modelo LightGBM, explica o modelo com valores SHAP, agrupa os alunos com K-Means e apresenta análises por descritor do SAEB, com interface gráfica e relatório em PDF.
@@ -44,8 +48,8 @@ Os dados e os simulados usados na pesquisa não são distribuídos.
 
 ## Como citar
 
-CAMPOS, André de. **SABIÁ+**: código-fonte (versão 4). 2026.
+CAMPOS, André de. **SABIÁ+**: código-fonte (versão 4). 2026. Disponível em: https://github.com/EndriuXX/sabia-plus.
 
 ## Licença
 
-Ainda não definida.
+[CC BY 4.0 (Atribuição 4.0 Internacional)](LICENSE.txt).
